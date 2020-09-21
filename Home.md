@@ -56,7 +56,7 @@
 ```
 *Until web components are natively supported by all browsers, it is necessary to use polyfills
 
-**2. Include PDB Redo as HTML Element and set 'pdbe-id' attribute**
+**2. Include PDB Redo as HTML Element and set 'pdb-id' attribute**
 ```html
 <pdb-redo pdb-id="1cbs"></pdb-redo>
 ```
