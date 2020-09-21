@@ -1,20 +1,20 @@
-# PDB Redo
+# PDB-REDO
 
-**PDB Redo is available as a JS plugin and as a Web-component (custom HTML Element)**
+**PDB-REDO is available as a JS plugin and as a Web-component (custom HTML Element)**
 
 ## Setup
-* [PDB Redo as JS plugin](#PDB-Redo-as-JS-plugin)
-* [PDB Redo as web component](#PDB-Redo-as-Web-component)
+* [PDB-REDO as JS plugin](#PDB-Redo-as-JS-plugin)
+* [PDB-REDO as web component](#PDB-Redo-as-Web-component)
 * [Working Examples](#working-example)
 
-## PDB Redo as JS plugin
+## PDB-REDO as JS plugin
 
-### Steps to include PDB Redo as a JavaScript plugin in a web application
+### Steps to include PDB-REDO as a JavaScript plugin in a web application
 
 **1. Include the library script file in your web page**
 
 ```html
- <!-- PDB Redo JS and CSS file -->
+ <!-- PDB-REDO JS and CSS file -->
  <link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/css/pdb-redo-2.0.0.css">
  <script src="https://www.ebi.ac.uk/pdbe/pdb-component-library/js/pdb-redo-plugin-2.0.0.js"></script>
 ```
@@ -34,11 +34,11 @@
       
 </script>
 ```
-**[Check here the example demonstrating all the steps](https://embed.plnkr.co/plunk/fyawwgR2CBAI0e0s)**
+**[Check here the example demonstrating all the steps](https://embed.plnkr.co/plunk/6yMSpEBETnsMpSMA)**
 
-## PDB Redo as Web-component
+## PDB-REDO as Web-component
 
-### Steps to include PDB Redo as a web-component in a web application
+### Steps to include PDB-REDO as a web-component in a web application
 
 **1. Include the library style and script files in your web page**
 
@@ -50,18 +50,18 @@
 <!-- Required to polyfill modern browsers as code is ES5 for IE... -->
 <script src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs/custom-elements-es5-adapter.js" charset="utf-8" defer></script>
 
-<!-- PDB Redo web-component CSS and JS file -->
+<!-- PDB-REDO web-component CSS and JS file -->
 <link rel="stylesheet" type="text/css" href="https://www.ebi.ac.uk/pdbe/pdb-component-library/css/pdb-redo-2.0.0.css">
-<script src="https://www.ebi.ac.uk/pdbe/pdb-component-library/js/pdb-redo-component-2.0.0.js" defer></script>
+<script src="https://www.ebi.ac.uk/pdbe/pdb-component-library/js/pdb-redo-component-2.0.0.js"></script>
 ```
 *Until web components are natively supported by all browsers, it is necessary to use polyfills
 
-**2. Include PDB Redo as HTML Element and set 'pdb-id' attribute**
+**2. Include PDB-REDO as HTML Element and set 'pdb-id' attribute**
 ```html
 <pdb-redo pdb-id="1cbs"></pdb-redo>
 ```
 **[Check here the example demonstrating all the steps](https://embed.plnkr.co/plunk/62ag4CFPRU56z6ca)**
 
 ## Working Example
-* [PDB Redo Plugin demo](https://embed.plnkr.co/plunk/fyawwgR2CBAI0e0s)
-* [PDB Redo web-component demo](https://embed.plnkr.co/plunk/62ag4CFPRU56z6ca)
+* [PDB-REDO Plugin demo](https://embed.plnkr.co/plunk/6yMSpEBETnsMpSMA)
+* [PDB-REDO web-component demo](https://embed.plnkr.co/plunk/62ag4CFPRU56z6ca)
